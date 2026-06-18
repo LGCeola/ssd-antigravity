@@ -1,2 +1,3 @@
 # ssd-antigravity
-Disciplina de Inteligência Artificial
+### Disciplina de Inteligência Artificial
+- Acadêmico: Lucas Grimes Ceola

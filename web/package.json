@@ -1,0 +1,12 @@
+{
+  "name": "cars-landing-page",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "vite src --host --port 3000",
+    "build": "vite build src",
+    "preview": "vite preview src"
+  },
+  "devDependencies": {
+    "vite": "^6.0.0"
+  }
+}
